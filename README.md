@@ -4,8 +4,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0001-two-sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0015-3sum) |
@@ -38,8 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2965-find-missing-and-repeated-values](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0001-two-sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0128-longest-consecutive-sequence) |
@@ -48,34 +48,34 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2965-find-missing-and-repeated-values](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/2965-find-missing-and-repeated-values) |
 ## Union-Find
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0128-longest-consecutive-sequence) |
 ## Matrix
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0048-rotate-image](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0073-set-matrix-zeroes) |
 | [2965-find-missing-and-repeated-values](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0048-rotate-image](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0069-sqrtx) |
 | [2965-find-missing-and-repeated-values](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/2965-find-missing-and-repeated-values) |
 ## Simulation
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0054-spiral-matrix) |
 ## Prefix Sum
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0410-split-array-largest-sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0560-subarray-sum-equals-k) |
 ## Binary Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -94,15 +94,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/1539-kth-missing-positive-number) |
 ## Dynamic Programming
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0118-pascals-triangle](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0410-split-array-largest-sum) |
 ## Sorting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0015-3sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0056-merge-intervals) |
@@ -110,65 +110,65 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0229-majority-element-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Counting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0229-majority-element-ii](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0229-majority-element-ii](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0229-majority-element-ii) |
 ## Two Pointers
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0015-3sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0088-merge-sorted-array) |
 ## Quicksort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0056-merge-intervals](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0056-merge-intervals) |
 ## Divide and Conquer
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0004-median-of-two-sorted-arrays) |
 | [0493-reverse-pairs](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0493-reverse-pairs) |
 ## Binary Indexed Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0493-reverse-pairs](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0493-reverse-pairs) |
 ## Segment Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0493-reverse-pairs](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0493-reverse-pairs) |
 ## Merge Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0493-reverse-pairs](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0493-reverse-pairs) |
 ## Ordered Set
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0493-reverse-pairs](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0493-reverse-pairs) |
 ## Treap
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0493-reverse-pairs](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0493-reverse-pairs) |
 ## Newton's Method
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0069-sqrtx](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0069-sqrtx) |
 ## Greedy
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0410-split-array-largest-sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0410-split-array-largest-sum) |
 ## Stack
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0145-binary-tree-postorder-traversal) |
 ## Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0101-symmetric-tree) |
@@ -181,8 +181,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Depth-First Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0101-symmetric-tree) |
@@ -194,8 +194,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Binary Tree
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0101-symmetric-tree) |
@@ -208,21 +208,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0543-diameter-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Breadth-First Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0100-same-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0101-symmetric-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## DP on Trees
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0543-diameter-of-binary-tree) |
 ## Database
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0584-find-customer-referee](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0595-big-countries) |
+| [1280-students-and-examinations](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1280-students-and-examinations/) | Easy |
 <!---LeetCode Topics End-->
