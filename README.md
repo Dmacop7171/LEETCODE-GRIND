@@ -227,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/0620-not-boring-movies/) | Easy |
+| [1251-average-selling-price](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1251-average-selling-price/) | Easy |
 | [1280-students-and-examinations](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1280-students-and-examinations/) | Easy |
 | [1934-confirmation-rate](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1934-confirmation-rate/) | Medium |
 <!---LeetCode Topics End-->
