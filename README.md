@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0584-find-customer-referee](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/master/0595-big-countries) |
+| [0596-classes-with-at-least-5-students](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0620-not-boring-movies](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/0620-not-boring-movies/) | Easy |
 | [1070-product-sales-analysis-iii](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1070-product-sales-analysis-iii/) | Medium |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
