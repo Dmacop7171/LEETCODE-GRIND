@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1211-queries-quality-and-percentage](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1211-queries-quality-and-percentage/) | Easy |
 | [1251-average-selling-price](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1251-average-selling-price/) | Easy |
 | [1280-students-and-examinations](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1280-students-and-examinations/) | Easy |
+| [1729-find-followers-count](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1729-find-followers-count/) | Easy |
 | [1934-confirmation-rate](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1934-confirmation-rate/) | Medium |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
 <!---LeetCode Topics End-->
