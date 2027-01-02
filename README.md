@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1211-queries-quality-and-percentage](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1211-queries-quality-and-percentage/) | Easy |
 | [1251-average-selling-price](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1251-average-selling-price/) | Easy |
 | [1280-students-and-examinations](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1280-students-and-examinations/) | Easy |
+| [1321-restaurant-growth](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1321-restaurant-growth/) | Medium |
 | [1341-movie-rating](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1341-movie-rating/) | Medium |
 | [1729-find-followers-count](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1729-find-followers-count/) | Easy |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Dmacop7171/LEETCODE-GRIND/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
