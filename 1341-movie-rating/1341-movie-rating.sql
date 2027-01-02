@@ -1,19 +1,21 @@
--- Write your PostgreSQL query statement below
-with newt as (select u.user_id  , u.name , count(r.user_id)
-from Users as u left join  MovieRating as r  on u.user_id = r.user_id
-group by u.user_id , u.name
-order by count desc, u.name 
-limit 1) ,
-newt2 as (select m.title , avg(mr.rating) as avg_rating
-from Movies as m left join MovieRating as mr on m.movie_id = mr.movie_id
-where to_char(mr.created_at , 'yyyy-mm') = '2020-02'
-group by m.title
-order by avg_rating desc , m.title
-limit 1
-) 
-
-select name as results 
-from newt
-union all
-select title
-from newt2
+WITH top_user AS (
+  SELECT u.name
+  FROM Users u
+  JOIN MovieRating r ON r.user_id = u.user_id
+  GROUP BY u.user_id, u.name
+  ORDER BY COUNT(*) DESC, u.name
+  LIMIT 1
+),
+top_movie AS (
+  SELECT m.title
+  FROM Movies m
+  JOIN MovieRating mr ON mr.movie_id = m.movie_id
+  WHERE mr.created_at >= '2020-02-01'
+    AND mr.created_at <  '2020-03-01'
+  GROUP BY m.movie_id, m.title
+  ORDER BY AVG(mr.rating) DESC, m.title
+  LIMIT 1
+)
+SELECT name AS results FROM top_user
+UNION ALL
+SELECT title FROM top_movie;
